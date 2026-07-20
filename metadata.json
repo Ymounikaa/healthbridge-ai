@@ -1,0 +1,6 @@
+{
+  "name": "HealthBridge AI",
+  "description": "An accessible multilingual healthcare platform designed to help migrant workers overcome language and literacy barriers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
